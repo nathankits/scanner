@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Scanner</string>
+    <string name="settings">Settings</string>
+    <string name="server_ip">Server IP</string>
+    <string name="_192_168_1_100">192.168.1.100</string>
+    <string name="server_port">Server Port</string>
+    <string name="_5050">5050</string>
+    <string name="save">Save</string>
+    <string name="scan_barcode_here">Scan barcode here</string>
+    <string name="ready">Ready</string>
+    <string name="creator">By: Nathaniel Quitua</string>
+</resources>
